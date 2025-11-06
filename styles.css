@@ -1,0 +1,3 @@
+body { font-family: system-ui, Arial, sans-serif; padding: 2rem; max-width: 720px; margin: auto; }
+header { background: #f4f4f4; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
+button { padding: .6rem 1rem; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; }
